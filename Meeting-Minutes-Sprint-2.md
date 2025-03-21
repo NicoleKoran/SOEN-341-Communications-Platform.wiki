@@ -1,4 +1,4 @@
-<html><head></head><body><p>Here is your <strong>GitHub Wiki</strong> page in a ready-to-copy format:</p>
+<html><head></head><body>
 <hr>
 <h1>Meeting Minutes: SOEN 341 Communications Platform</h1>
 <h2>Date: February 2, 2025 – March 2, 2025</h2>
