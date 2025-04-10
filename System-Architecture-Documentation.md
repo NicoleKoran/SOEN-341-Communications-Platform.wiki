@@ -14,7 +14,7 @@ Here’s a visual block diagram of the architecture:
 ![Block Diagram](path/to/your/block-diagram.png)
 
 > Replace with actual path or URL like:  
-> `![Block Diagram](https://raw.githubusercontent.com/your-username/your-repo/main/docs/block-diagram.png)`
+> `![Block Diagram](https://github.com/NicoleKoran/SOEN-341-Communications-Platform/wiki/Detailed-Block-Diagram-%E2%80%90-Overall-Architecure)`
 
 ---
 
