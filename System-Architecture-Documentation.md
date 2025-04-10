@@ -11,11 +11,7 @@ We use three main layers:
 
 Here’s a visual block diagram of the architecture:
 
-![Block Diagram](path/to/your/block-diagram.png)
-
-> Replace with actual path or URL like:  
-> `![Block Diagram](https://github.com/NicoleKoran/SOEN-341-Communications-Platform/wiki/Detailed-Block-Diagram-%E2%80%90-Overall-Architecure)`
-
+![block_diagram_with_controller](https://github.com/user-attachments/assets/2fcf2240-6861-4c31-9317-00ea57e55f1e)
 ---
 
 ###  UML Class Diagram
