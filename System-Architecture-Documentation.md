@@ -23,7 +23,7 @@ The system is not modularized into packages with 10+ classes, but it does implem
 
 Each entity has its own properties and behavior (e.g., sending messages, replying, managing chats). The UML diagram below summarizes these core domain models and their relationships:
 
-![UML Class Diagram](path/to/your/class-diagram.png)
+![Screenshot 2025-04-10 at 7 36 00 PM](https://github.com/user-attachments/assets/2ae1dc80-699e-449e-b007-ea56944b11b0)
 
 ---
 
